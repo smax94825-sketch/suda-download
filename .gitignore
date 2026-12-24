@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pdf
+*.part
+*.log
+.env
+.venv/
+profile/
+downloads/
+metadata/
+status.json
+*.zip

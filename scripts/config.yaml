@@ -1,0 +1,10 @@
+vpn: https://wvpn.suda.edu.cn/
+cnki: https://www.cnki.net/
+school_marker: '退出登录|安全退出|注销登录|退出系统|我的资源|个人资源|退出登入'
+institution: '苏州大学'
+interval_hours: 12
+download_seconds: 120
+wait_minutes: 20
+channel: chrome
+
+direct: true
